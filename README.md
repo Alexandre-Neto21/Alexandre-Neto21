@@ -19,7 +19,7 @@ An end-to-end, Snowflake-first platform. Planned stack: PostgreSQL, Airbyte, Sno
 ### 📂 Other projects
 
 - **[Adventure Works — Sales Analytics](https://github.com/Alexandre-Neto21/desafio_adventure_works)**: <br>
-End-to-end project turning OLTP data into a dimensional model with dbt and Databricks, served through a Power BI dashboard.
+Project turning OLTP data into a dimensional model with dbt and Databricks, served through a Power BI dashboard.
 - **[Northwind — Sales Analytics](https://github.com/Alexandre-Neto21/desafio_northwind)**: <br>
 Layered dbt models (staging, intermediate, marts) on Databricks, with a Power BI dashboard for sales, customers, products and employees.
   
